@@ -3,7 +3,7 @@
 ### Research Enthusiast | Technology Learner | Computer & Mobile Phone Technician | Translator
 
 Welcome to my GitHub profile!
-I am a graduand of the **University of Nairobi**, where I studied History and Kiswahili, and a graduate of the **Aspire Leaders Program**, completed in September 2026. I have a strong interest in research, knowledge development, communication and technology. My academic background has equipped me with skills in historical research, information analysis, documentation, writing and interpretation. I have also studied **Graphic Design** and currently work as a **Computer and Mobile Phone Technician**, offering laptop and mobile phone repair, troubleshooting, technical support, and Wi-Fi and internet connectivity services. Additionally, I provide **English-Kiswahili and Kiswahili-English translation services**.
+I am a graduand of the **University of Nairobi**, where I studied History and Kiswahili and a graduate of the **Aspire Leaders Program**, completed in September 2026. I have a strong interest in research, knowledge development, communication and technology. My academic background has equipped me with skills in historical research, information analysis, documentation, writing and interpretation. I have also studied **Graphic Design** and currently work as a **Computer and Mobile Phone Technician**, offering laptop and mobile phone repair, troubleshooting, technical support and Wi-Fi and internet connectivity services. Additionally, I provide **English-Kiswahili and Kiswahili-English translation services**.
 
 I am continuously expanding my digital skills through programming, web development and artificial intelligence. I am particularly interested in combining research and technology to solve real-world problems, improve access to information and create opportunities.
 
@@ -57,5 +57,3 @@ I am developing my skills through practical projects and continuous learning, pa
 ---
 
 *Continuous learning, critical thinking and practical problem-solving are at the heart of my journey.*
-
-**Together, let's learn, build and create meaningful impact!** 🚀
